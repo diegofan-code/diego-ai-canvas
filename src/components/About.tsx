@@ -41,20 +41,48 @@ const About = () => {
           <div className="animate-slide-in-left">
             <h2 className="text-3xl font-bold mb-8 gradient-text">My Journey</h2>
             <div className="space-y-6">
-              <p className="text-foreground/80 leading-relaxed">
-                My journey began at <strong className="text-primary">Grupo Boticário</strong>, where I mastered deploying ML models to production, 
-                automating workflows, and connecting data science with engineering. I've become an expert in 
-                Google Cloud Platform, building scalable solutions that bridge the gap between research and real-world applications.
+              <p className="text-foreground/80 leading-relaxed text-lg">
+                <strong className="text-primary">5+ years transforming ideas into production-ready AI systems</strong> that deliver measurable business impact. I don't just build models—I architect complete solutions that scale, perform, and drive real results.
               </p>
+              
+              <div className="bg-gradient-to-r from-primary/10 to-accent/10 p-6 rounded-xl border border-primary/20">
+                <h4 className="text-xl font-bold mb-4 text-primary">🏆 Proven Track Record</h4>
+                <ul className="space-y-3 text-foreground/80">
+                  <li className="flex items-start">
+                    <span className="text-accent mr-2 mt-1">▶</span>
+                    <span><strong>Award-winning innovation:</strong> 3rd Place in Technological Innovation for AI document processing platform achieving <strong>95%+ accuracy</strong></span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-accent mr-2 mt-1">▶</span>
+                    <span><strong>Enterprise-scale impact:</strong> Led complete ML model migration for major clients using cutting-edge GCP infrastructure</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-accent mr-2 mt-1">▶</span>
+                    <span><strong>Framework creator:</strong> Built internal ML framework that streamlined workflows for entire data science teams</span>
+                  </li>
+                </ul>
+              </div>
+
               <p className="text-foreground/80 leading-relaxed">
-                I specialize in creating end-to-end machine learning systems, from initial data processing to 
-                production deployment. My experience spans traditional ML models, modern generative AI systems, 
-                and everything in between.
+                My expertise spans the <strong className="text-primary">complete AI/ML stack</strong>: from Python and cloud architecture to advanced RAG systems with LangChain, production MLOps with Docker/Kubernetes, and real-time data processing with Apache Kafka and PySpark. I've mastered <strong className="text-accent">Google Cloud Platform</strong> to build solutions that don't just work—they excel at scale.
               </p>
+
+              <div className="bg-secondary/20 p-5 rounded-lg border-l-4 border-primary">
+                <p className="text-foreground/80 leading-relaxed italic">
+                  "What sets me apart? I bridge the gap between cutting-edge research and business reality. My background as a <strong>Financial Analyst</strong> taught me to think strategically about ROI and operational efficiency—skills that make my AI solutions not just technically impressive, but commercially viable."
+                </p>
+              </div>
+
               <p className="text-foreground/80 leading-relaxed">
-                Before diving into AI, I worked as a <strong className="text-accent">Financial Analyst</strong>, which developed my analytical 
-                mindset and attention to detail - skills that continue to enhance my approach to data-driven problem-solving.
+                Whether you need to <strong className="text-primary">deploy your first ML model</strong>, <strong className="text-accent">scale existing AI systems</strong>, or <strong className="text-primary">build next-generation RAG applications</strong>, I bring the technical depth and business acumen to make it happen. I don't just code—I solve problems that matter.
               </p>
+              
+              <div className="text-center p-4 bg-gradient-to-r from-primary/5 to-accent/5 rounded-lg">
+                <p className="text-lg font-semibold text-primary mb-2">Ready to turn your AI vision into reality?</p>
+                <p className="text-sm text-foreground/70">
+                  Explore my work: <a href="https://site-zeta-tawny.vercel.app/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-medium">https://site-zeta-tawny.vercel.app/</a>
+                </p>
+              </div>
             </div>
           </div>
 

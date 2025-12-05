@@ -8,13 +8,14 @@ const Projects = () => {
       title: "Gumly Framework",
       description: "Internal ML framework designed to streamline data scientists' workflows and accelerate model deployment. Built to support multiple ML projects with standardized processes.",
       tech: ["Python", "Machine Learning", "Framework Design", "Automation"],
-      github: "https://github.com/GAVB-SERVICOS/Gumly/blob/main/README.md",
+      github: "https://github.com/diegofan-code/gumly/tree/main",
       featured: true
     },
     {
       title: "Web Scraping Intelligence Suite",
       description: "Developed 5 comprehensive web scraping pipelines for competitive intelligence and business strategy. Automated data collection for market analysis.",
       tech: ["Python", "Web Scraping", "Data Analysis", "Automation"],
+      github:"https://github.com/diegofan-code/scrapy-aosfatos",
       featured: true
     },
     {
@@ -40,6 +41,12 @@ const Projects = () => {
       description: "Automated system monitoring using Zabbix API, creating intelligent reports for infrastructure management and operational reliability.",
       tech: ["Python", "Zabbix API", "Automation", "Monitoring"],
       featured: false
+    },
+    {
+      title: "Collector-AI-MS Platform",
+      description: "🏆 Award-winning AI Document Processing Platform that earned 3rd Place in Technological Innovation. Built scalable microservices for intelligent document classification and query resolution in financial services with 95%+ accuracy.",
+      tech: ["Python", "FastAPI", "LangChain", "Azure OpenAI", "MongoDB", "MLOps", "Docker", "Vector Databases"],
+      featured: true
     }
   ];
 
@@ -120,7 +127,7 @@ const Projects = () => {
         </div>
 
         <div className="animate-slide-up" style={{ animationDelay: '0.6s' }}>
-          <h3 className="text-2xl font-semibold mb-6 text-primary gradient-text">Outros Projetos</h3>
+          <h3 className="text-2xl font-semibold mb-6 text-primary gradient-text">Others Projects</h3>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {projects.filter(p => !p.featured).map((project, index) => (

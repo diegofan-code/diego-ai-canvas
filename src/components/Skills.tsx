@@ -25,7 +25,7 @@ const Skills = () => {
     },
     {
       title: "Vector & Search",
-      skills: ["Pinecone", "AstraDB", "Supabase", "Elasticsearch", "Vector Search", "RAG Systems"]
+      skills: ["Pinecone", "AstraDB", "Supabase", "MongoDB", "Elasticsearch", "Vector Search", "RAG Systems"]
     }
   ];
 

@@ -4,40 +4,42 @@ import { Calendar, MapPin } from "lucide-react";
 const Experience = () => {
   const experiences = [
     {
-      title: "Machine Learning Engineer",
+      title: "Machine Learning Engineer and MLOps",
       company: "Grupo Boticário",
       period: "April 2021 - June 2025",
-      location: "Salvador, Bahia, Brasil",
+      location: "Porto Alegre - RS, Brasil",
       description: [
-        "Co-created a new Framework based on Data Scientists codes to support ML projects and streamline workflows",
-        "Developed 5 web scraping projects for competitive intelligence and business strategy",
-        "Led entire migration project of ML models for major client using GCP tools (BigQuery, Cloud Storage, Vertex AI, Cloud Functions)",
-        "Created and deployed Feature Store framework to improve ML model automation",
-        "Built performance dashboards using GitLab, Cloud Scheduler, Cloud Functions, and BigQuery",
+        "Co-created a new Framework based on Data Scientists codes to support ML projects and streamline workflows (https://github.com/diegofan-code/gumly/tree/main)",
+        "Developed 5 web scraping projects for competitive intelligence and business strategy targeting future contract opportunities",
+        "Led entire migration project of ML models for major client using GCP tools (BigQuery, Cloud Storage, Vertex AI, Cloud Functions, Artifact Registry, Container Registry)",
+        "Implemented CI/CD pipelines using GitLab to trigger automation for each ML model deployment",
+        "Created and deployed Feature Store framework to solve problems and improve ML model automation",
+        "Built performance dashboards using GitLab, Cloud Scheduler, Cloud Functions, Vertex AI, and BigQuery",
         "Rebuilt entire LLM pipeline using Cloud Functions, GKE, GitHub, Cloud Scheduler, OpenAI, and Vector Stores",
-        "Automated system monitoring using Zabbix API, improving operational reliability"
+        "Automated system monitoring using Zabbix API to generate reports about machines requiring maintenance",
+        "Performed ML model refactoring and adaptation for Google Cloud Platform deployment",
+        "Deployed tools for model training and retraining as part of post-migration projects",
+        "Extensive experience with Google Cloud Platform, CI/CD, Vertex AI, Airflow, PySpark, Python, SQL, Docker, and Kubernetes"
       ]
     },
     {
-      title: "Data Science Tech I",
-      company: "GAVB",
-      period: "April 2021 - June 2022",
-      location: "Canoas, Rio Grande do Sul, Brazil",
+      title: "Backend Engineer, AI Developer with MLOps Expertise",
+      company: "South System",
+      period: "Julho 2025 - Present",
+      location: "Remote, Brazil",
       description: [
-        "Developed data science solutions and analytics frameworks",
-        "Worked on machine learning model development and deployment",
-        "Collaborated on data pipeline optimization projects"
-      ]
-    },
-    {
-      title: "Financial Analyst",
-      company: "SINPOSBA - Sindicato dos Trabalhadores em Postos de Combustíveis da Bahia",
-      period: "October 2018 - April 2021",
-      location: "Salvador, Bahia, Brasil",
-      description: [
-        "Implemented new management system bridging accounting and financial operations",
-        "Created comprehensive audit reports and financial documentation",
-        "Managed document control processes for accounting operations"
+        "🏆 Contributed to 3rd Place Award in Technological Innovation for Collector-AI-MS platform - AI Document Processing Platform",
+        "Developed and maintained backend services using LangChain and LangGraph frameworks for AI workflow orchestration and state management",
+        "Implemented intelligent document classification and retrieval APIs with vector databases and semantic search capabilities",
+        "Built scalable microservices architecture using FastAPI with MongoDB Atlas integration and Azure OpenAI API connections",
+        "Specialized in MLOps implementation including MLflow for experiment tracking, model versioning, and performance monitoring",
+        "Established automated deployment pipelines using Docker containerization and CI/CD best practices",
+        "Implemented comprehensive monitoring and observability solutions with OpenTelemetry distributed tracing",
+        "Delivered robust backend infrastructure supporting 95%+ accuracy in document classification",
+        "Developed with Python, FastAPI, async/await programming, RESTful APIs, and Pydantic validation",
+        "Integrated AI/ML technologies: LangChain, LangGraph, Azure OpenAI GPT-4, RAG (Retrieval-Augmented Generation)",
+        "Managed infrastructure with Docker, containerization, microservices architecture, and Vault secrets management",
+        "Collaborated with cross-functional teams including data scientists, DevOps engineers, and product stakeholders"
       ]
     }
   ];
